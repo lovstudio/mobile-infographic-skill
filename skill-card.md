@@ -63,7 +63,7 @@ global。运行在本地 Agent 会话；没有浏览器时只能使用 `scaffold
 
 ## Skill Version
 
-0.1.0
+0.21.0
 
 ## Ethical Considerations
 
